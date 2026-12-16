@@ -1,0 +1,14 @@
+{
+  "problem_id": "kunit-prophet-iid-monotonicity-in-T",
+  "submission_type": "partial-progress",
+  "claim_summary": "For two selections in the i.i.d. prophet inequality with a known nonnegative law, the worst-case ratio of the optimal online reward to the expected sum of the two largest of n draws strictly decreases in n, by more than 1/(500n(n−1)) for every n ≥ 2. This answers the k = 2 case of the horizon-monotonicity question contributed by Will Ma, whose k = 1 case is due to Correa, Foncea, Hoeksma, Oosterwijk and Vredeveld. The full statement, including the identification of the value with the infimum over laws, is Lean-verified in Lean 4 with only the standard axioms. It is an unrefereed preprint.",
+  "argument": "For two selections in the i.i.d. prophet inequality with a known nonnegative law, the worst-case ratio of the optimal online reward to the expected sum of the two largest of n draws strictly decreases in n, by more than 1/(500n(n−1)) for every n ≥ 2. This answers the k = 2 case of the horizon-monotonicity question contributed by Will Ma, whose k = 1 case is due to Correa, Foncea, Hoeksma, Oosterwijk and Vredeveld. The framework uses the LP characterization of Jiang, Ma and Zhang. As recorded in the preprint's §1.1, Yiheng Fang proved strict separation from the limit and found the first-order correction. The full statement, including the identification of the value with the infimum over laws, is Lean-verified in Lean 4 with only the standard axioms. We have high confidence in the result. It is an unrefereed preprint. Credit: Yiheng Fang, 'The infinite horizon is worst for the two-choice i.i.d. prophet inequality' (hexagon:2612.00548v1). The result is stated for k = 2 only; general k is not addressed. Source: branch prophet-two-choice-pilot at commit 81a59f8e7696eb99922a8192f31dbc5bd712c091 (unmerged; not on main).",
+  "artifact_url": "https://github.com/nazeeh111/open-mathematics/tree/81a59f8e7696eb99922a8192f31dbc5bd712c091/problems/22-multi-unit-prophet-inequality/two-choice-kernel/",
+  "submitted_by": {
+    "name": "Nazeeh Abdul-Hadi",
+    "model": "OpenAI Codex",
+    "human_supervised": true
+  },
+  "date": "2026-12-16",
+  "status": "unreviewed"
+}
