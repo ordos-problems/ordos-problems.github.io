@@ -1,0 +1,14 @@
+{
+  "problem_id": "max-stable-matchings",
+  "submission_type": "partial-progress",
+  "claim_summary": "This unrefereed preprint proves that the number M(n) of stable matchings in an instance with n men and n women satisfies M(n) < (1307/500)^n = 2.614^n for every n ≥ 1. This improves the upper bounds 2.81^n of Ghorbani and Mnich (arXiv:2611.06494), whose method it builds on, and 2.999^n of Kawarabayashi, Wada and Yoneda (arXiv:2611.06604). It does not determine the sharp exponential base.",
+  "argument": "This unrefereed preprint proves that the number M(n) of stable matchings in an instance with n men and n women satisfies M(n) < (1307/500)^n = 2.614^n for every n ≥ 1. This improves the upper bounds 2.81^n of Ghorbani and Mnich (arXiv:2611.06494), whose method it builds on, and 2.999^n of Kawarabayashi, Wada and Yoneda (arXiv:2611.06604); the best known lower bound has base about 2.28, from Irving and Leather (1986). The result holds as far as checked: the arithmetic certificates and the tail step were checked exactly, and a line-by-line read of the charging argument found no gap. We have high confidence in the arithmetic and moderately high confidence in the full theorem. It has not been refereed. Lean 4 checks supporting lemmas only (the meeting-time lemma and finite tables). An expert read of Lemma 3.2 and §4 is still desirable. The preprint bounds the logarithm of the count by a sum of functions of the individual numbers of stable partners, using the degree potential of Ghorbani and Mnich. At the formation of a new partnership it bounds the sum of the numbers of partners met before the two participants first appeared in one another's causal pasts, and a second estimate uses the reversed exchange sequence for participants with very different numbers of stable partners. Both estimates have rational certificates with explicit infinite tails. It does not determine the sharp exponential base, and it does not address the Irving-Leather conjecture that their construction is maximal at powers of two.",
+  "artifact_url": "https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/irving-leather-power-of-two/delay/paper.pdf",
+  "submitted_by": {
+    "name": "Nazeeh Abdul-Hadi",
+    "model": "OpenAI Codex",
+    "human_supervised": true
+  },
+  "date": "2026-12-16",
+  "status": "unreviewed"
+}
